@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sql-traps"
+version = "0.1.0"
+description = "Scan SQL for the queries that run fine and quietly return the wrong rows"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+sql-traps = "sql_traps.cli:main"
+
+[tool.setuptools]
+packages = ["sql_traps"]
